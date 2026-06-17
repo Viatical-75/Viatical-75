@@ -13,10 +13,10 @@ My journey in computer science has led me to develop a passion for Networking & 
 |-----------------------------------------------|----------------------------|
 | SIEM Implementation and Log Analysis          | <a href="https://docs.google.com/document/d/1PFjZ0K2ZPf5D-5q01qD-0nzG6haKxbBOLPEdbeIrJFc/edit?usp=sharing">Detection Lab</a>|
 | SOAR and EDR Automation | <a href="https://docs.google.com/document/d/1rtfyaB9c2zkLKACRTd-FEkkIQZ9ZDCdfFaPinkXpfLk/edit?usp=sharing">SOC Automation Lab</a>|
-| Security Automation with Shuffle SOAR         | SOC Automation Lab|
-| Incident Response Planning and Execution      | SOC Automation Lab|
-| Case Management with TheHive                  | SOC Automation Lab|
-| Scripting and Automation for Threat Mitigation | SOC Automation Lab|
+| Simple Network         | Network Lab| 
+| Unamed     | Network Lab|
+| Unamed                  | Network Lab|
+| Unamed | Network Lab|
 
 ## Tools
 
@@ -28,13 +28,19 @@ My journey in computer science has led me to develop a passion for Networking & 
 
 ### Endpoint
 <div>
-    <img src="https://img.shields.io/badge/-Microsoft_Defender_for_Endpoint-00A4EF?&style=for-the-badge&logo=Microsoft&logoColor=white" /> 
+    <img src="https://img.shields.io/badge/-Microsoft_Defender_for_Endpoint-00A4EF?&style=for-the-badge&logo=Microsoft&logoColor=white" />
+    <img src="https://img.shields.io/badge/-LimaCharlie-00C853?style=for-the-badge&logoColor=white" />
 </div>
 
 ### SIEM
 <div>
     <img src="https://img.shields.io/badge/-Microsoft_Sentinel-0078D4?&style=for-the-badge&logo=Microsoft&logoColor=white" />
     <img src="https://img.shields.io/badge/-Elastic-005571?&style=for-the-badge&logo=Elastic&logoColor=white" />
+</div>
+
+### SOAR
+<div>
+    <img src="https://img.shields.io/badge/-Tines-7C3AED?style=for-the-badge&logoColor=white" />
 </div>
 
 ## Certifications
