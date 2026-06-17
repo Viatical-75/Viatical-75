@@ -1,7 +1,7 @@
 # Hello, I'm Alex
 <a href="https://www.linkedin.com/in/alex-young-0308223a7/?skipRedirect=true"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-I am a recent graduate from Mohawk College with an interest in Networking & CyberSecurity and a dedication to solving complex problems.
+I am a recent graduate from Mohawk Colleges Network Engineering and Security Analyst prograam with an interest in Networking & CyberSecurity and a dedication to solving complex problems.
 
 ## Objective
 
