@@ -14,7 +14,7 @@ My journey in computer science has led me to develop a passion for Networking & 
 | SIEM Implementation and Log Analysis          | <a href="https://docs.google.com/document/d/1PFjZ0K2ZPf5D-5q01qD-0nzG6haKxbBOLPEdbeIrJFc/edit?usp=sharing">Detection Lab</a>|
 | SOAR and EDR Automation | <a href="https://docs.google.com/document/d/1rtfyaB9c2zkLKACRTd-FEkkIQZ9ZDCdfFaPinkXpfLk/edit?usp=sharing">SOC Automation Lab</a>|
 | Simple Network         | <a href="https://docs.google.com/document/d/1HaxNyXkX8qqLRrukQw1QCWnTZdd7YgA-YqeZaAkKAAQ/edit?usp=sharing">Simple Network Lab</a>|
-| Enterprise Network    |<a href="<a href="https://docs.google.com/document/d/1HaxNyXkX8qqLRrukQw1QCWnTZdd7YgA-YqeZaAkKAAQ/edit?usp=sharing">Simple Network Lab</a">Enterprise Network Lab</a>|
+| Enterprise Network    |<a href="https://docs.google.com/document/d/1HaxNyXkX8qqLRrukQw1QCWnTZdd7YgA-YqeZaAkKAAQ/edit?usp=sharing">Simple Network Lab</a">Enterprise Network Lab</a>|
 
 ## Tools
 
